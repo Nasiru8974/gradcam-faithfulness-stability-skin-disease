@@ -1,0 +1,29 @@
+Duplicate_Group_ID,Number_of_Images,Classes,Splits,Label_Conflict,Cross_Split,Recommended_Action
+DUP_001,2,Eczema,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_002,2,Psoriasis,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_003,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_004,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_005,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_006,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_007,2,Vitiligo,test; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_008,2,Vitiligo,test; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_009,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_010,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_011,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_012,2,Vitiligo,test; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_013,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_014,2,Vitiligo,test; train,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_015,2,Psoriasis,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_016,3,Psoriasis; Tinea,train; validation,True,True,MANUAL_LABEL_REVIEW_BEFORE_SPLITTING
+DUP_017,3,Eczema; Tinea,train; validation,True,True,MANUAL_LABEL_REVIEW_BEFORE_SPLITTING
+DUP_018,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_019,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_020,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_021,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_022,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_023,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_024,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_025,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_026,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_027,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
+DUP_028,2,Vitiligo,train; validation,False,True,REASSIGN_DUPLICATE_GROUP_TO_ONE_SPLIT
